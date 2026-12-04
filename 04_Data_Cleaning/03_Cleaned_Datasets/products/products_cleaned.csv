@@ -1,0 +1,21 @@
+product_id,product_name,category,subcategory,unit_price
+P001,Samsung Galaxy A15,Electronics,Mobile Phones,3499
+P002,JBL Tune 520BT,Electronics,Audio,899
+P003,Hisense 43-inch Smart TV,Electronics,Television,4999
+P004,Logitech Wireless Mouse,Electronics,Computer Accessories,399
+P005,HP Wireless Keyboard,Electronics,Computer Accessories,599
+P006,Defy Microwave 20L,Appliances,Kitchen Appliances,1499
+P007,Russell Hobbs Kettle,Appliances,Kitchen Appliances,699
+P008,Samsung 9kg Washing Machine,Appliances,Laundry,7499
+P009,Generic USB-C Cable,Electronics,Cables,199
+P010,Apple USB-C Cable,Electronics,Cables,499
+P011,Nike Everyday T-Shirt,Clothing,Menswear,449
+P012,Cotton Hoodie,Clothing,Menswear,599
+P013,School Backpack,Stationery,Bags,299
+P014,A4 Copy Paper 500 Sheet,Stationery,Paper,89
+P015,Ballpoint Pen Pack,Stationery,Writing,39
+P016,Laundry Detergent 2L,Household,Cleaning,119
+P017,Dishwashing Liquid 750ml,Household,Cleaning,59
+P018,LED Desk Lamp,Home,Lighting,249
+P019,Extension Lead 5m,Home,Electrical,299
+P020,Non-stick Frying Pan,Appliances,Cookware,399
