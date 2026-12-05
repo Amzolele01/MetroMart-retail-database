@@ -1,0 +1,20 @@
+return_id,transaction_id,customer_id_return,product_id_return,quantity_returned,return_date,reason,customer_id_sale,product_id_sale,quantity,transaction_date,_merge,customer_match,product_match,quantity_exceeds_sale,return_before_sale,days_after_sale
+R00055,T0007130,C1080,P017,1,2026-01-12,Customer Changed Mind,C1080,P017,1,2025-12-29 06:58:30,both,True,True,False,False,13
+R00159,T0052114,C0376,P017,3,2026-01-19,Incorrect Item,C0376,P017,4,2025-12-29 02:08:33,both,True,True,False,False,20
+R00238,T0098631,C0255,P002,2,2026-01-10,Other,C0255,P002,2,2025-12-26 20:48:55,both,True,True,False,False,14
+R00366,T0005125,C1051,P002,3,2026-01-28,Incorrect Item,C1051,P002,4,2025-12-29 18:21:28,both,True,True,False,False,29
+R00373,T0099795,C0994,P002,2,2026-01-08,Incorrect Item,C0994,P002,4,2025-12-12 20:14:08,both,True,True,False,False,26
+R00387,T0098204,C0844,P007,1,2026-01-07,Customer Changed Mind,C0844,P007,3,2025-12-30 04:07:43,both,True,True,False,False,7
+R00577,T0099943,C0381,P014,2,2026-01-10,Other,C0381,P014,3,2025-12-14 10:19:55,both,True,True,False,False,26
+R00602,T0069392,C0409,P002,1,2026-01-02,Incorrect Item,C0409,P002,3,2025-12-26 04:00:47,both,True,True,False,False,6
+R00664,T0021547,C1200,P001,1,2026-01-15,Damaged,C1200,P001,1,2025-12-25 08:58:58,both,True,True,False,False,20
+R00769,T0087387,C0408,P015,1,2026-01-05,Customer Changed Mind,C0408,P015,3,2025-12-10 18:32:33,both,True,True,False,False,25
+R00836,T0098831,C0032,P019,4,2026-01-03,Customer Changed Mind,C0032,P019,4,2025-12-06 21:58:55,both,True,True,False,False,27
+R00840,T0089171,C0530,P008,2,2026-01-12,Other,C0530,P008,2,2025-12-21 21:32:59,both,True,True,False,False,21
+R00968,T0007298,C0955,P003,2,2026-01-12,Incorrect Item,C0955,P003,2,2025-12-31 14:07:45,both,True,True,False,False,11
+R01002,T0043563,C1018,P015,4,2026-01-07,Other,C1018,P015,4,2025-12-10 14:16:28,both,True,True,False,False,27
+R01013,T0090438,C1183,P005,2,2026-01-05,Customer Changed Mind,C1183,P005,3,2025-12-12 21:32:48,both,True,True,False,False,23
+R01042,T0013007,C0488,P020,4,2026-01-07,Damaged,C0488,P020,5,2025-12-25 04:22:16,both,True,True,False,False,12
+R01263,T0086678,C0533,P019,2,2026-01-12,Other,C0533,P019,5,2025-12-15 16:52:50,both,True,True,False,False,27
+R01509,T0029420,C1157,P002,2,2026-01-16,Incorrect Item,C1157,P002,2,2025-12-31 00:24:29,both,True,True,False,False,15
+R01612,T0020803,C1019,P020,1,2026-01-15,Customer Changed Mind,C1019,P020,3,2025-12-28 10:38:46,both,True,True,False,False,17

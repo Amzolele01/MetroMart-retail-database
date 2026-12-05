@@ -1,0 +1,10 @@
+transaction_id,product_id,total_quantity_returned,return_records,quantity,quantity_exceeds_sale
+T0000735,P002,9,1,5,True
+T0019621,P001,9,1,5,True
+T0023828,P001,9,1,1,True
+T0035854,P017,1,1,-3,True
+T0036791,P004,9,1,2,True
+T0038076,P003,9,1,1,True
+T0082542,P018,9,1,1,True
+T0098066,P007,9,1,3,True
+T0099958,P014,9,1,4,True

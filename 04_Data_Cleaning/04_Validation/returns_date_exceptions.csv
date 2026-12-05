@@ -1,0 +1,1 @@
+return_id,transaction_id,customer_id_return,product_id_return,quantity_returned,return_date,reason,customer_id_sale,product_id_sale,quantity,transaction_date,_merge,customer_match,product_match,quantity_exceeds_sale,return_before_sale

@@ -1,0 +1,10 @@
+return_id,transaction_id,customer_id_return,product_id_return,quantity_returned,return_date,reason,customer_id_sale,product_id_sale,quantity,transaction_date,_merge,customer_match,product_match,quantity_exceeds_sale,return_before_sale
+R00026,T0099958,C0963,P014,9,2025-06-04,Customer Changed Mind,C0963,P014,4,2025-05-07 05:12:06,both,True,True,True,False
+R00177,T0082542,C0461,P018,9,2025-09-07,Other,C0461,P018,1,2025-08-16 22:44:16,both,True,True,True,False
+R00451,T0023828,C0865,P001,9,2024-07-21,Other,C0865,P001,1,2024-07-20 05:19:22,both,True,True,True,False
+R00813,T0000735,C0003,P002,9,2025-04-07,Damaged,C0003,P002,5,2025-03-26 15:33:53,both,True,True,True,False
+R00881,T0036791,C0725,P004,9,2025-12-13,Other,C0725,P004,2,2025-12-02 04:37:59,both,True,True,True,False
+R01076,T0038076,C0804,P003,9,2023-10-23,Damaged,C0804,P003,1,2023-09-29 11:38:08,both,True,True,True,False
+R01359,T0035854,C0682,P017,1,2024-06-17,Customer Changed Mind,C0682,P017,-3,2024-06-06 11:54:11,both,True,True,True,False
+R01424,T0098066,C0290,P007,9,2024-10-26,Other,C0290,P007,3,2024-10-21 02:14:08,both,True,True,True,False
+R01758,T0019621,C1084,P001,9,2025-08-18,Other,C1084,P001,5,2025-08-11 04:50:27,both,True,True,True,False
