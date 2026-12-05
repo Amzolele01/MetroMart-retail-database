@@ -1,56 +1,81 @@
 # Products Dataset Validation Report
 
-## 1. Purpose
+## 1. Dataset Overview
 
-This report documents the validation of the cleaned MetroMart products dataset and verifies that the cleaning process preserved original records and values except for the approved category corrections.
+The cleaned Products dataset was validated against the original source file and the approved category reference.
 
-## 2. Validation Approach
+| Attribute | Result |
+|---|---:|
+| Records | 20 |
+| Columns | 5 |
+| Missing or blank values | 0 |
+| Duplicate product IDs | 0 |
+| Duplicate product names | 0 |
+| Minimum unit price | R39 |
+| Maximum unit price | R7,499 |
 
-Validation was performed using Python and pandas.
+## 2. Category Validation
 
-Two validation processes were conducted:
+All category values use the approved category vocabulary.
 
-- **Independent validation:** Checked the cleaned dataset's structure, completeness, uniqueness, category consistency and price integrity.
-- **Original-to-cleaned comparison:** Compared the cleaned CSV against the original Excel source to verify record preservation and approved changes.
+| Category | Records |
+|---|---:|
+| Electronics | 7 |
+| Appliances | 4 |
+| Stationery | 3 |
+| Clothing | 2 |
+| Household | 2 |
+| Home | 2 |
+| **Total** | **20** |
 
-## 3. Validation Results
+No universal subcategory-to-category mapping was enforced. Original subcategory values were preserved.
 
-- Total records: 20
-- Total columns: 5
-- Missing or blank values: 0
-- Duplicate product IDs: 0
-- Duplicate product names: 0
-- Unapproved categories: 0
-- Invalid category/subcategory combinations: 0
-- Non-numeric or missing prices: 0
-- Minimum unit price: R39
-- Maximum unit price: R7,499
-
-## 4. Original-to-Cleaned Comparison
+## 3. Original vs Cleaned Comparison
 
 The comparison confirmed:
 
-- All 20 original product IDs were preserved.
-- No additional or missing product records were identified.
-- Product names remained unchanged.
-- Subcategories remained unchanged.
-- Unit prices remained unchanged.
-- Exactly six approved category corrections were applied.
+- All 20 original product IDs were retained.
+- No unexpected product IDs were introduced.
+- Product names were preserved.
+- Subcategories were preserved.
+- Unit prices were preserved.
+- Six category corrections matched the approved correction list.
 
-All category corrections matched the documented cleaning decisions.
+## 4. Category Corrections Verified
 
-## 5. Final Validation Outcome
+| Product ID | Original category | Cleaned category |
+|---|---|---|
+| P002 | electronics | Electronics |
+| P003 | electronics | Electronics |
+| P004 | Electronic | Electronics |
+| P006 | electronics | Appliances |
+| P016 | Electronic | Household |
+| P020 | Electronic | Appliances* |
 
-**Total validation checks:** 23
+*P020's classification as Appliances remains provisional and requires business confirmation.*
 
-**Passed:** 23
+## 5. Price Validation
 
-**Failed:** 0
+- All prices were numeric and present.
+- All prices were whole numbers.
+- All prices were positive.
+- Minimum price: R39.
+- Maximum price: R7,499.
 
-**Result: ALL VALIDATION CHECKS PASSED**
+## 6. Validation Results
 
-The cleaned products dataset passed all structural, integrity and comparison checks.
+| Result | Count |
+|---|---:|
+| Total checks | 22 |
+| Passed | 22 |
+| Failed | 0 |
 
-## 6. Conclusion
+**Final result: All 22 validation checks passed.**
 
-The products dataset is considered successfully cleaned and validated. The original source file remains unchanged, and the cleaned dataset is ready for the next stage of the MetroMart project.
+## 7. Outstanding Business Confirmation
+
+The product category reference provides broad category descriptions but does not define product-specific classification rules.
+
+P020 (Non-stick Frying Pan) remains classified as Appliances provisionally. Business confirmation is required before treating this classification as final.
+
+No product records were removed. Original product names, IDs, subcategories and prices were preserved.

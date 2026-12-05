@@ -55,23 +55,6 @@ EXPECTED_CATEGORY_COUNTS = {
 }
 
 # Define the approved subcategory-to-category relationships.
-EXPECTED_SUBCATEGORIES = {
-    "Mobile Phones": "Electronics",
-    "Audio": "Electronics",
-    "Television": "Electronics",
-    "Computer Accessories": "Electronics",
-    "Cables": "Electronics",
-    "Kitchen Appliances": "Appliances",
-    "Laundry": "Appliances",
-    "Cookware": "Appliances",
-    "Menswear": "Clothing",
-    "Bags": "Stationery",
-    "Paper": "Stationery",
-    "Writing": "Stationery",
-    "Cleaning": "Household",
-    "Lighting": "Home",
-    "Electrical": "Home"
-}
 
 EXPECTED_MIN_PRICE = 39
 EXPECTED_MAX_PRICE = 7499
@@ -225,43 +208,6 @@ report(
     "Category distribution",
     actual_category_counts,
     EXPECTED_CATEGORY_COUNTS
-)
-
-
-# --------------------------------------------------
-# 8. Subcategory and category consistency
-# --------------------------------------------------
-
-# Verify that every subcategory belongs to its approved category.
-invalid_combinations = []
-
-for _, row in cleaned.iterrows():
-    expected_category = EXPECTED_SUBCATEGORIES.get(
-        row["subcategory"]
-    )
-
-    if expected_category is None:
-        invalid_combinations.append(
-            (
-                row["product_id"],
-                row["subcategory"],
-                "Unknown subcategory"
-            )
-        )
-
-    elif row["category"] != expected_category:
-        invalid_combinations.append(
-            (
-                row["product_id"],
-                row["subcategory"],
-                row["category"]
-            )
-        )
-
-report(
-    "Invalid category/subcategory combinations",
-    invalid_combinations,
-    []
 )
 
 

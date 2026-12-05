@@ -8,6 +8,7 @@ from collections import Counter
 file_path = (
     Path(__file__).parent.parent
     / "03_Cleaned_Datasets"
+    / "customers"
     / "customers_cleaned.csv"
 )
 

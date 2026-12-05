@@ -1,0 +1,4 @@
+# Intermediate Sales cleaning outputs
+/04_Data_Cleaning/04_Validation/sales_cleaned_date_standardised.csv
+/04_Data_Cleaning/04_Validation/sales_cleaned_discount_corrected.csv
+/04_Data_Cleaning/04_Validation/sales_cleaned_ids_standardised.csv
